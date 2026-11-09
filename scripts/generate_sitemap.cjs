@@ -85,6 +85,16 @@ function generateSitemapXml() {
     lines.push(buildUrlEntry(enUrl, ruUrl, enUrl, 'monthly', '0.75', CLINICAL_CASES_LASTMOD));
   }
 
+  // 5. Scientific Documents / Publications
+  lines.push('  <!-- Documents / Publications -->');
+  const bookPdfLastmod = getFileDate('public/pdf/metod/bolezn_immunitet_infraks_rus.pdf', '2026-10-10');
+  lines.push(`  <url>
+    <loc>${DOMAIN}/pdf/metod/bolezn_immunitet_infraks_rus.pdf</loc>
+    <lastmod>${bookPdfLastmod}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>`);
+
   lines.push('</urlset>\n');
   return lines.join('\n');
 }
@@ -92,7 +102,8 @@ function generateSitemapXml() {
 const xml = generateSitemapXml();
 const targetPath = path.resolve(__dirname, '../public/sitemap.xml');
 fs.writeFileSync(targetPath, xml, 'utf-8');
-console.log('Successfully generated public/sitemap.xml with', CORE_PAGES.length * 2 + clinicalCasesData.length * 2, 'URLs.');
+const totalUrls = CORE_PAGES.length * 2 + clinicalCasesData.length * 2 + 1;
+console.log('Successfully generated public/sitemap.xml with', totalUrls, 'URLs.');
 
 const distPath = path.resolve(__dirname, '../dist/sitemap.xml');
 if (fs.existsSync(path.dirname(distPath))) {

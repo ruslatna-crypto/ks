@@ -20,9 +20,28 @@
     { "source": "/clinical-cases", "destination": "/klinik", "permanent": true },
     { "source": "/clinical-cases/:id", "destination": "/klinik/:id", "permanent": true },
     { "source": "/en/clinical-cases", "destination": "/en/klinik", "permanent": true },
-    { "source": "/en/clinical-cases/:id", "destination": "/en/klinik/:id", "permanent": true }
+    { "source": "/en/clinical-cases/:id", "destination": "/en/klinik/:id", "permanent": true },
+    { "source": "/pdf/metod/0_disease_and_immunity_ru.pdf", "destination": "/pdf/metod/bolezn_immunitet_infraks_rus.pdf", "permanent": true },
+    { "source": "/pdf/metod/0%20ПОНЯТИЕ%20О%20БОЛЕЗНИ%20И%20ИММУНИТЕТЕ%20ИИ.pdf", "destination": "/pdf/metod/bolezn_immunitet_infraks_rus.pdf", "permanent": true },
+    { "source": "/pdf/metod/0 ПОНЯТИЕ О БОЛЕЗНИ И ИММУНИТЕТЕ ИИ.pdf", "destination": "/pdf/metod/bolezn_immunitet_infraks_rus.pdf", "permanent": true },
+    { "source": "/pdf/0_disease_and_immunity_ru.pdf", "destination": "/pdf/metod/bolezn_immunitet_infraks_rus.pdf", "permanent": true },
+    { "source": "/pdf/0%20ПОНЯТИЕ%20О%20БОЛЕЗНИ%20И%20ИММУНИТЕТЕ%20ИИ.pdf", "destination": "/pdf/metod/bolezn_immunitet_infraks_rus.pdf", "permanent": true },
+    { "source": "/pdf/0 ПОНЯТИЕ О БОЛЕЗНИ И ИММУНИТЕТЕ ИИ.pdf", "destination": "/pdf/metod/bolezn_immunitet_infraks_rus.pdf", "permanent": true }
   ],
   "headers": [
+    {
+      "source": "/pdf/metod/bolezn_immunitet_infraks_rus\\.pdf",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/pdf"
+        },
+        {
+          "key": "Link",
+          "value": "<https://www.infraks.uz/pdf/metod/bolezn_immunitet_infraks_rus.pdf>; rel=\"canonical\""
+        }
+      ]
+    },
     {
       "source": "/(.*)",
       "headers": [

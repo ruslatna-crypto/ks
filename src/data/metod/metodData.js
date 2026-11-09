@@ -696,8 +696,8 @@ export const METOD_DOCUMENTS = {
       descRu: 'Фундаментальный научный труд профессора Р. Х. Рахимова: болезнь, иммунитет и взаимосвязь физиологических процессов в организме. Детальный анализ гомеостаза, митохондрий, клеточного дыхания и резонансного ИК-воздействия при патологиях.',
       descEn: 'Fundamental scientific work by Professor R. Kh. Rakhimov: disease, immunity, and interrelationship of physiological processes in the organism. Detailed analysis of homeostasis, mitochondria, cellular respiration, and resonance IR action in pathologies.',
       fileRu: {
-        filename: '0 ПОНЯТИЕ О БОЛЕЗНИ И ИММУНИТЕТЕ ИИ.pdf',
-        url: '/pdf/metod/0_disease_and_immunity_ru.pdf',
+        filename: 'bolezn_immunitet_infraks_rus.pdf',
+        url: '/pdf/metod/bolezn_immunitet_infraks_rus.pdf',
         size: '938 КБ',
         pages: '30 стр.',
         coverUrl: '/images/metod/book0_ru_cover.webp'

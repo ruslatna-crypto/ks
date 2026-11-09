@@ -2344,4 +2344,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
+  <!-- Documents / Publications -->
+  <url>
+    <loc>https://www.infraks.uz/pdf/metod/bolezn_immunitet_infraks_rus.pdf</loc>
+    <lastmod>2026-10-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
