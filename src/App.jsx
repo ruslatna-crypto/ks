@@ -1,5 +1,6 @@
 import React, { useEffect, Suspense, lazy } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import { LanguageProvider } from './context/LanguageContext';
 import Header from './components/Header';
 import Footer from './components/Footer';
@@ -150,6 +151,7 @@ function App() {
         </main>
         <Footer />
         <ScrollToTopButton />
+        <Analytics />
       </div>
     </LanguageProvider>
   );
