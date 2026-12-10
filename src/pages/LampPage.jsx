@@ -362,6 +362,13 @@ const LampPage = () => {
 
   const [lightboxIndex, setLightboxIndex] = useState(0);
 
+  const scrollToEmitterOrder = () => {
+    const targetEl = document.getElementById('emitter-order');
+    if (targetEl) {
+      targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
   const breadcrumbs = [
     { title: lang === 'en' ? 'Developments' : 'Разработки' },
     { title: lang === 'en' ? 'Lamps for local use' : 'Лампы локального назначения' }
@@ -394,6 +401,17 @@ const LampPage = () => {
 
       <div className="container">
         <Breadcrumbs items={breadcrumbs} />
+
+        {/* Jump to Emitter Order Section */}
+        <div className="lamp-order-jump-wrap">
+          <button
+            type="button"
+            className="lamp-order-jump-btn"
+            onClick={scrollToEmitterOrder}
+          >
+            {lang === 'en' ? 'Order Emitters' : 'Заказ излучателей'}
+          </button>
+        </div>
 
         {/* Page Title */}
         <div style={{ marginBottom: 24 }}>
@@ -543,7 +561,43 @@ const LampPage = () => {
         </section>
 
         {/* Order Form Section placed at bottom of content directly before footer */}
-        <LampOrderForm />
+        <div id="emitter-order" className="lamp-emitter-order-anchor">
+          <div className="lamp-emitter-order-intro">
+            <h2 className="lamp-order-title">
+              {lang === 'en' ? 'Order Emitters' : 'Заказ излучателей'}
+            </h2>
+            <p className="lamp-emitter-order-subtitle">
+              {lang === 'en'
+                ? 'Submit a direct request for manufacturing and delivery or contact us directly via the links below'
+                : 'Оформите прямую заявку на изготовление и поставку или свяжитесь с нами напрямую по указанным ссылкам'}
+            </p>
+            <div className="lamp-emitter-messengers">
+              <a
+                href="https://t.me/Arax09"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="lamp-messenger-btn lamp-messenger-btn--telegram"
+              >
+                <span className="lamp-messenger-icon-wrap">
+                  <img src="/images/icons/telegram.svg" alt="" aria-hidden="true" />
+                </span>
+                <span>Telegram</span>
+              </a>
+              <a
+                href="https://max.ru/u/f9LHodD0cOI_o9yTcBG16aJR-e9-T6oqJiIzodxyg9pnkXiHcmrhOM1yxOU"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="lamp-messenger-btn lamp-messenger-btn--max"
+              >
+                <span className="lamp-messenger-icon-wrap">
+                  <img src="/images/icons/max.svg" alt="" aria-hidden="true" />
+                </span>
+                <span>MAX</span>
+              </a>
+            </div>
+          </div>
+          <LampOrderForm />
+        </div>
       </div>
 
       <Lightbox

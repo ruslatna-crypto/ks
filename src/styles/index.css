@@ -2472,6 +2472,202 @@ p, li {
   }
 }
 
+/* Lamp Page: Quick Jump Button to Emitter Order Section */
+.lamp-order-jump-wrap {
+  margin: 0 0 12px 0;
+}
+
+.lamp-order-jump-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 24px;
+  background-color: #DBEAFE;
+  color: #1E3A8A;
+  border: 1.5px solid #93C5FD;
+  border-radius: var(--radius-md);
+  font-family: inherit;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.3;
+  cursor: pointer;
+  transition: background-color 250ms ease, color 250ms ease, border-color 250ms ease, box-shadow 250ms ease, transform 200ms ease;
+}
+
+.lamp-order-jump-btn:hover,
+.lamp-order-jump-btn:focus-visible {
+  background-color: var(--color-accent-hover);
+  color: #FFFFFF;
+  border-color: var(--color-accent-hover);
+  box-shadow: 0 6px 16px rgba(211, 32, 37, 0.22);
+}
+
+.lamp-order-jump-btn:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.lamp-order-jump-btn:active {
+  transform: translateY(1px);
+}
+
+.lamp-emitter-order-anchor {
+  margin-top: 52px;
+  padding-top: 10px;
+  scroll-margin-top: 145px;
+}
+
+.lamp-emitter-order-anchor .lamp-order-section {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.lamp-emitter-order-anchor .lamp-order-header {
+  display: none;
+}
+
+.lamp-emitter-order-intro {
+  max-width: 880px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+.lamp-emitter-order-subtitle {
+  font-size: 0.94rem;
+  color: var(--color-text-secondary);
+  max-width: 680px;
+  margin: 0 auto 18px;
+  line-height: 1.6;
+}
+
+.lamp-emitter-messengers {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@keyframes lampMessengerPulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.lamp-messenger-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 8px 20px 8px 10px;
+  border-radius: 9999px;
+  font-size: 0.96rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #FFFFFF;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  transform: scale(1);
+  will-change: transform;
+  transition: transform 250ms ease, box-shadow 250ms ease, filter 250ms ease;
+}
+
+.lamp-messenger-btn:hover {
+  color: #FFFFFF;
+}
+
+.lamp-messenger-btn:active {
+  transform: scale(0.98);
+}
+
+.lamp-messenger-btn:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.lamp-messenger-btn--telegram {
+  background: linear-gradient(135deg, #0284C7 0%, #229ED9 100%);
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.24);
+}
+
+.lamp-messenger-btn--telegram:hover {
+  box-shadow: 0 8px 20px rgba(2, 132, 199, 0.34);
+  filter: brightness(1.06);
+}
+
+.lamp-messenger-btn--max {
+  background: linear-gradient(135deg, #1D4ED8 0%, #4F46E5 50%, #7C3AED 100%);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+}
+
+.lamp-messenger-btn--max:hover {
+  box-shadow: 0 8px 20px rgba(91, 33, 182, 0.36);
+  filter: brightness(1.08);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .lamp-messenger-btn--telegram:hover,
+  .lamp-messenger-btn--max:hover {
+    animation: lampMessengerPulse 1s ease-in-out infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lamp-messenger-btn--telegram,
+  .lamp-messenger-btn--telegram:hover,
+  .lamp-messenger-btn--max,
+  .lamp-messenger-btn--max:hover {
+    animation: none !important;
+    transform: none !important;
+  }
+}
+
+.lamp-messenger-icon-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  flex-shrink: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14);
+}
+
+.lamp-messenger-icon-wrap img {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .lamp-emitter-order-anchor {
+    scroll-margin-top: 190px;
+  }
+}
+
+@media (max-width: 480px) {
+  .lamp-order-jump-btn {
+    padding: 11px 20px;
+    font-size: 1rem;
+  }
+  .lamp-emitter-messengers {
+    gap: 10px;
+  }
+  .lamp-messenger-btn {
+    padding: 7px 16px 7px 9px;
+    font-size: 0.92rem;
+  }
+}
+
 /* ==========================================================
    Lamp Page Order Form (Telegram Integrated)
    ========================================================== */
