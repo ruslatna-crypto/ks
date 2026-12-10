@@ -4,6 +4,9 @@ import { useLanguage } from '../context/LanguageContext';
 import { translations } from '../data/translations';
 import { Search, Menu, X, ChevronDown, Phone, Mail, FileText, ExternalLink, ArrowRight, Youtube } from 'lucide-react';
 import { isSearchRouteAllowed, getQueryStems, normalizeSearchText } from '../utils/searchFilters';
+import contactsData from '../../content/data/contacts.json';
+
+const maxUrl = contactsData?.social_links?.max || '';
 
 const VkIcon = ({ size = 15 }) => (
   <svg
@@ -179,7 +182,7 @@ const Header = () => {
                 <a href="https://t.me/Rus_Lat" target="_blank" rel="noopener noreferrer" className="social-icon-btn" title="Telegram">
                   <img src="/images/icons/telegram.svg" alt="Telegram" />
                 </a>
-                <a href="https://max.ru/u/+998998336783" target="_blank" rel="noopener noreferrer" className="social-icon-btn" title="MAX: +998 99 8336783">
+                <a href={maxUrl} target="_blank" rel="noopener noreferrer" className="social-icon-btn" title="MAX: +998 99 8336783">
                   <img src="/images/icons/max.svg" alt="MAX" />
                 </a>
               </div>
@@ -545,7 +548,7 @@ const Header = () => {
                 <a href="https://t.me/Rus_Lat" target="_blank" rel="noopener noreferrer" className="social-icon-btn" title="Telegram">
                   <img src="/images/icons/telegram.svg" alt="Telegram" />
                 </a>
-                <a href="https://max.ru/u/+998998336783" target="_blank" rel="noopener noreferrer" className="social-icon-btn" title="MAX: +998 99 8336783">
+                <a href={maxUrl} target="_blank" rel="noopener noreferrer" className="social-icon-btn" title="MAX: +998 99 8336783">
                   <img src="/images/icons/max.svg" alt="MAX" />
                 </a>
               </div>
